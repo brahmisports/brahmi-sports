@@ -179,7 +179,7 @@ ul {
       rgba(0, 0, 0, 0.42) 62%,
       rgba(0, 0, 0, 0.12) 100%
     ),
-    url("../images/hero/hero-banner.png");
+    url("../images/hero/hero-banner.webp");
   background-size: cover;
   background-position: 68% center;
   background-repeat: no-repeat;
@@ -374,28 +374,28 @@ ul {
 
 
 .football-card{
-    background-image:url("../images/sports/football.png");
+    background-image:url("../images/sports/football.webp");
     background-position:50% 18%;
 }
 
 .baseball-card{
-    background-image:url("../images/sports/baseball.png");
+    background-image:url("../images/sports/baseball.webp");
     background-position:48% 10%;
 }
 
 .basketball-card{
-    background-image:url("../images/sports/basketball.png");
+    background-image:url("../images/sports/basketball.webp");
     background-position:50% 20%;
 }
 
 .soccer-card{
-    background-image:url("../images/sports/soccer.png");
+    background-image:url("../images/sports/soccer.webp");
     background-position:50% 15%;
     
 }
 
 .apparel-card{
-    background-image:url("../images/sports/apparel.png");
+    background-image:url("../images/sports/apparel.webp");
     background-position:50% 12%;
     
 }
@@ -1090,6 +1090,7 @@ ul {
 }
 
 .portfolio-feature {
+    grid-column: auto;
     min-height: 420px;
 }
 
@@ -1154,7 +1155,7 @@ ul {
         rgba(0,0,0,.75) 55%,
         rgba(0,0,0,.25) 100%
     ),
-    url("../images/hero/hero-banner-mobile.png");
+    url("../images/hero/hero-banner-mobile.webp");
 
     background-position: 85% center;
     background-size:cover;
