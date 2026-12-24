@@ -785,6 +785,197 @@ ul {
 .cta-buttons .primary-button:hover{
     box-shadow:0 15px 35px rgba(215,25,32,.35);
 }
+/* Quote form */
+
+.quote-layout {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 70px;
+  align-items: center;
+}
+
+.quote-layout .cta-content {
+  text-align: left;
+}
+
+.quote-layout .cta-content h2 {
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+}
+
+.quote-contact {
+  color: var(--light-gray);
+  line-height: 1.8;
+}
+
+.quote-contact a {
+  color: var(--white);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.quote-contact a:hover {
+  color: var(--red);
+}
+
+.quote-form {
+  padding: 40px 36px;
+  scroll-margin-top: 24px;
+  text-align: left;
+  background: #101010;
+  border: 1px solid #242424;
+  border-top: 4px solid var(--red);
+}
+
+.quote-form h3 {
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.quote-note,
+.quote-hint {
+  color: var(--light-gray);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.quote-note {
+  margin-bottom: 24px;
+}
+
+.quote-note span,
+.quote-field label span {
+  color: #ff5a60;
+}
+
+.quote-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.quote-field-wide {
+  grid-column: 1 / -1;
+}
+
+.quote-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* 16px text stops iPhones from zooming in when a field is tapped */
+.quote-field input,
+.quote-field select,
+.quote-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--white);
+  color-scheme: dark;
+  background-color: #050505;
+  border: 1px solid #6b6b6b;
+  border-radius: 0;
+}
+
+.quote-field textarea {
+  resize: vertical;
+}
+
+.quote-field input:focus,
+.quote-field select:focus,
+.quote-field textarea:focus {
+  outline: 2px solid var(--red);
+  outline-offset: 1px;
+  border-color: var(--red);
+}
+
+.quote-hint {
+  margin-top: 8px;
+}
+
+.quote-trap {
+  display: none;
+}
+
+.quote-form .primary-button {
+  width: 100%;
+  padding: 18px 22px;
+  border: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.quote-form .primary-button:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}
+
+.quote-form .primary-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.quote-status {
+  line-height: 1.6;
+}
+
+.quote-status:not(:empty) {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: #050505;
+  border-left: 4px solid var(--light-gray);
+}
+
+.quote-status.success {
+  border-left-color: #2fb865;
+}
+
+.quote-status.error {
+  border-left-color: var(--red);
+}
+
+.quote-status a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+  .quote-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 45px;
+  }
+
+  .quote-layout .cta-content {
+    text-align: center;
+  }
+
+  .quote-form {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .quote-form {
+    padding: 28px 18px;
+  }
+
+  .quote-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Footer */
 
 .site-footer {

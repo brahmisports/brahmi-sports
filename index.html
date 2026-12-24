@@ -69,7 +69,7 @@
     <i class="fa-solid fa-bars"></i>
 </button>
 
-          <a href="mailto:brahmisports@gmail.com?subject=Request%20a%20Quote" class="quote-button">
+          <a href="#quote-form" class="quote-button">
             Request a Quote
             <span>→</span>
           </a>
@@ -94,7 +94,7 @@
       </p>
 
       <div class="hero-buttons">
-        <a href="mailto:brahmisports@gmail.com?subject=Request%20a%20Quote" class="primary-button">Request a Quote</a>
+        <a href="#quote-form" class="primary-button">Request a Quote</a>
         <a href="#portfolio" class="secondary-button">View Our Work</a>
       </div>
     </div>
@@ -118,7 +118,7 @@
         <div class="sport-card-content">
           <h3>Football</h3>
           <p>Custom Uniforms</p>
-          <a href="mailto:brahmisports@gmail.com?subject=Football%20Uniform%20Inquiry">→</a>
+          <a href="#quote-form" data-sport="Football" aria-label="Request a football quote">→</a>
         </div>
       </article>
 
@@ -130,7 +130,7 @@
         <div class="sport-card-content">
           <h3>Baseball</h3>
           <p>Custom Uniforms</p>
-          <a href="mailto:brahmisports@gmail.com?subject=Baseball%20Uniform%20Inquiry">→</a>
+          <a href="#quote-form" data-sport="Baseball" aria-label="Request a baseball quote">→</a>
         </div>
       </article>
 
@@ -142,7 +142,7 @@
         <div class="sport-card-content">
           <h3>Basketball</h3>
           <p>Custom Uniforms</p>
-          <a href="mailto:brahmisports@gmail.com?subject=Basketball%20Uniform%20Inquiry">→</a>
+          <a href="#quote-form" data-sport="Basketball" aria-label="Request a basketball quote">→</a>
         </div>
       </article>
 
@@ -154,7 +154,7 @@
         <div class="sport-card-content">
           <h3>Soccer</h3>
           <p>Custom Uniforms</p>
-          <a href="mailto:brahmisports@gmail.com?subject=Soccer%20Uniform%20Inquiry">→</a>
+          <a href="#quote-form" data-sport="Soccer" aria-label="Request a soccer quote">→</a>
         </div>
       </article>
 
@@ -166,7 +166,7 @@
         <div class="sport-card-content">
           <h3>Custom Apparel</h3>
           <p>Custom Designs</p>
-          <a href="mailto:brahmisports@gmail.com?subject=Custom%20Apparel%20Inquiry">→</a>
+          <a href="#quote-form" data-sport="Custom Apparel" aria-label="Request a custom apparel quote">→</a>
         </div>
       </article>
 
@@ -323,9 +323,9 @@
   </div>
 </section>
 <section class="cta-section" id="quote">
-  <div class="container">
+  <div class="container quote-layout">
 
-    <div class="cta-content" data-aos="zoom-in">
+    <div class="cta-content" data-aos="fade-right">
 
       <p class="cta-label">LET’S BUILD YOUR TEAM LOOK</p>
 
@@ -340,17 +340,91 @@
         premium-quality custom sportswear.
       </p>
 
-      <div class="cta-buttons">
-        <a href="mailto:brahmisports@gmail.com?subject=Request%20a%20Quote" class="primary-button">
-          Request a Quote
-        </a>
-
-        <a href="#contact" class="secondary-button">
-          Contact Us
-        </a>
-      </div>
+      <p class="quote-contact">
+        Prefer to talk? Email
+        <a href="mailto:brahmisports@gmail.com">brahmisports@gmail.com</a>
+        or call <a href="tel:+18402722202">+1 (840) 272-2202</a>.
+      </p>
 
     </div>
+
+    <!-- Without JavaScript the form opens the visitor's email app instead -->
+    <form
+      class="quote-form"
+      id="quote-form"
+      action="mailto:brahmisports@gmail.com?subject=Quote%20request"
+      method="post"
+      enctype="text/plain"
+    >
+      <h3>Request a Quote</h3>
+      <p class="quote-note">Fields marked <span>*</span> are required.</p>
+
+      <div class="quote-fields">
+        <div class="quote-field">
+          <label for="quote-name">Your name <span>*</span></label>
+          <input id="quote-name" name="Name" type="text" autocomplete="name" maxlength="100" required />
+        </div>
+
+        <div class="quote-field">
+          <label for="quote-email">Email <span>*</span></label>
+          <input id="quote-email" name="Email" type="email" autocomplete="email" maxlength="200" required />
+        </div>
+
+        <div class="quote-field">
+          <label for="quote-phone">Phone or WhatsApp</label>
+          <input id="quote-phone" name="Phone" type="tel" autocomplete="tel" maxlength="40" />
+        </div>
+
+        <div class="quote-field">
+          <label for="quote-team">Team or organization</label>
+          <input id="quote-team" name="Team" type="text" autocomplete="organization" maxlength="150" />
+        </div>
+
+        <div class="quote-field quote-field-wide">
+          <label for="quote-sport">What do you need? <span>*</span></label>
+          <select id="quote-sport" name="Product" required>
+            <option value="">Choose one</option>
+            <option value="Football">Football uniforms</option>
+            <option value="Baseball">Baseball uniforms</option>
+            <option value="Basketball">Basketball uniforms</option>
+            <option value="Soccer">Soccer uniforms</option>
+            <option value="Custom Apparel">Custom apparel</option>
+            <option value="Something else">Something else</option>
+          </select>
+        </div>
+
+        <div class="quote-field">
+          <label for="quote-quantity">How many? <span>*</span></label>
+          <input id="quote-quantity" name="Quantity" type="number" inputmode="numeric" min="1" max="100000" step="1" required />
+        </div>
+
+        <div class="quote-field">
+          <label for="quote-date">Needed by</label>
+          <input id="quote-date" name="Needed by" type="date" />
+        </div>
+
+        <div class="quote-field quote-field-wide">
+          <label for="quote-details">Tell us about your order</label>
+          <textarea
+            id="quote-details"
+            name="Details"
+            rows="4"
+            maxlength="3000"
+            aria-describedby="quote-details-hint"
+          ></textarea>
+          <p class="quote-hint" id="quote-details-hint">
+            Colors, sizes, names and numbers. You can send your logo by email later.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hidden from people. Spam robots tick it, which marks them as spam. -->
+      <input type="checkbox" name="botcheck" class="quote-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <button type="submit" class="primary-button">Send Request</button>
+
+      <p class="quote-status" id="quote-status" role="status" tabindex="-1"></p>
+    </form>
 
   </div>
 </section>
@@ -396,11 +470,11 @@
 
     <div class="footer-column" data-aos="fade-up" data-aos-delay="200">
       <h3>Our Sports</h3>
-      <a href="mailto:brahmisports@gmail.com?subject=Football%20Uniform%20Inquiry">Football</a>
-      <a href="mailto:brahmisports@gmail.com?subject=Baseball%20Uniform%20Inquiry">Baseball</a>
-      <a href="mailto:brahmisports@gmail.com?subject=Basketball%20Uniform%20Inquiry">Basketball</a>
-      <a href="mailto:brahmisports@gmail.com?subject=Soccer%20Uniform%20Inquiry">Soccer</a>
-      <a href="mailto:brahmisports@gmail.com?subject=Custom%20Apparel%20Inquiry">Custom Apparel</a>
+      <a href="#quote-form" data-sport="Football">Football</a>
+      <a href="#quote-form" data-sport="Baseball">Baseball</a>
+      <a href="#quote-form" data-sport="Basketball">Basketball</a>
+      <a href="#quote-form" data-sport="Soccer">Soccer</a>
+      <a href="#quote-form" data-sport="Custom Apparel">Custom Apparel</a>
     </div>
 
     <div class="footer-column footer-contact" data-aos="fade-up" data-aos-delay="300">
