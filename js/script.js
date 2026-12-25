@@ -14,11 +14,11 @@ navLinks.addEventListener("click", (event) => {
 
 // Quote form
 //
-// Paste the access key from https://web3forms.com between the quotes below.
-// Requests then arrive at the email address the key was made for.
+// The access key comes from https://web3forms.com.
+// Requests arrive at the email address the key was made for.
 // The key is meant to be public, so it is safe to keep in this file.
-// While it is empty, the form opens the visitor's email app instead.
-const WEB3FORMS_KEY = "";
+// If it is empty, the form opens the visitor's email app instead.
+const WEB3FORMS_KEY = "aa34b444-f41a-4e33-8509-05bdbdf080fc";
 const QUOTE_EMAIL = "brahmisports@gmail.com";
 
 const quoteForm = document.querySelector("#quote-form");
