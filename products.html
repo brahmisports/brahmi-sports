@@ -79,140 +79,227 @@
     </header>
 
     <main>
-      <section class="products-section" id="products">
+      <section class="page-banner">
+  <div class="container">
+    <p class="hero-label">OUR PRODUCTS</p>
+
+    <h1>
+      Made for
+      <span>your team.</span>
+    </h1>
+
+    <p class="hero-description">
+      Uniforms, hoodies, jackets, and hats in your colors, with your
+      name and numbers. You approve a free design mockup before we start.
+    </p>
+  </div>
+</section>
+<section class="products-section" id="products">
   <div class="container">
 
-    <div class="section-heading" data-aos="fade-up">
-      <p>OUR PRODUCTS</p>
-      <h1>MADE FOR YOUR TEAM</h1>
+    <div class="product-filters" role="group" aria-label="Show products by type" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="football" aria-pressed="false">Football</button>
+      <button type="button" data-filter="basketball" aria-pressed="false">Basketball</button>
+      <button type="button" data-filter="cheerleading" aria-pressed="false">Cheerleading</button>
+      <button type="button" data-filter="apparel" aria-pressed="false">Hoodies &amp; Jackets</button>
+      <button type="button" data-filter="hats" aria-pressed="false">Hats</button>
     </div>
 
+    <!-- To add a product, copy one <article> below. Give it its own id, set
+         data-category to one of the data-filter names above, and list every
+         photo under product-shots. The details window fills itself in. -->
     <div class="products-grid">
 
-      <article class="product-card product-card-full">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/football-set.webp" alt="Red and white American football jersey with matching pants" width="900" height="1200" loading="lazy">
-            <figcaption>Jersey and pants</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/football-red.webp" alt="Front of the football jersey with red shoulders and the number 23" width="900" height="1200" loading="lazy">
-            <figcaption>Red side</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/football-black.webp" alt="Front of the football jersey with black shoulders and the number 23" width="900" height="1200" loading="lazy">
-            <figcaption>Black side</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/football-black-back.webp" alt="Back of the black football jersey with the number 23" width="900" height="1200" loading="lazy">
-            <figcaption>Back</figcaption>
-          </figure>
-        </div>
+      <article class="product-card product-card-feature" id="football" data-category="football">
+        <button type="button" class="product-photo" aria-label="See photos and details: American Football Uniform">
+            <img src="images/products/football-red.webp" alt="Front of the red side of a football jersey with the number 23" width="900" height="1080" class="photo-main">
+            <img src="images/products/football-black.webp" alt="Front of the black side of the same football jersey" width="900" height="1080" class="photo-second">
+            <span class="product-badge">Reversible</span>
+        </button>
         <div class="product-info">
+          <p class="product-category">Football</p>
           <h2>American Football Uniform</h2>
-          <p>Football pants and a reversible jersey: red on one side, black on the other. We make them in your colors with your name and number.</p>
-          <a href="index.html?sport=Football#quote-form" aria-label="Request a quote: American football uniform">Request a Quote →</a>
+          <p class="product-text">A reversible jersey with football pants. Red on one side, black on the other.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Football#quote-form" class="product-quote" aria-label="Request a quote: American Football Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/football-red.webp" alt="Front of the red side of a football jersey with the number 23" width="900" height="1080" data-caption="Red side, front" loading="lazy">
+            <img src="images/products/football-black.webp" alt="Front of the black side of the same football jersey" width="900" height="1080" data-caption="Black side, front" loading="lazy">
+            <img src="images/products/football-set.webp" alt="Red side of the football jersey with football pants" width="900" height="1080" data-caption="Red side with pants" loading="lazy">
+            <img src="images/products/football-set-black.webp" alt="Black side of the football jersey with football pants" width="900" height="1080" data-caption="Black side with pants" loading="lazy">
+            <img src="images/products/football-red-back.webp" alt="Back of the red side with the number 23" width="900" height="1080" data-caption="Red side, back" loading="lazy">
+            <img src="images/products/football-black-back.webp" alt="Back of the black side with the number 23" width="900" height="1080" data-caption="Black side, back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Reversible jersey, so your team gets two looks</li>
+            <li>Football pants with a belt</li>
+            <li>V-neck collar</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card product-card-wide">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/hoodie-front.webp" alt="Front of a maroon and black custom hoodie" width="900" height="1200" loading="lazy">
-            <figcaption>Front</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/hoodie-back.webp" alt="Back of the maroon hoodie with the number 3" width="900" height="1200" loading="lazy">
-            <figcaption>Back</figcaption>
-          </figure>
-        </div>
+      <article class="product-card" id="hoodie" data-category="apparel">
+        <button type="button" class="product-photo" aria-label="See photos and details: Hoodie">
+            <img src="images/products/hoodie-front.webp" alt="Front of a maroon and black custom hoodie" width="900" height="1080" class="photo-main">
+            <img src="images/products/hoodie-back.webp" alt="Back of the maroon hoodie with the number 3" width="900" height="1080" class="photo-second">
+        </button>
         <div class="product-info">
+          <p class="product-category">Hoodies &amp; Jackets</p>
           <h2>Hoodie</h2>
-          <p>Pullover hoodie with a front pocket, in your colors with your name and number.</p>
-          <a href="index.html?sport=Hoodie#quote-form" aria-label="Request a quote: hoodie">Request a Quote →</a>
+          <p class="product-text">Pullover hoodie with a front pocket and lettering on the sleeve.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Hoodie#quote-form" class="product-quote" aria-label="Request a quote: Hoodie">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/hoodie-front.webp" alt="Front of a maroon and black custom hoodie" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/hoodie-back.webp" alt="Back of the maroon hoodie with the number 3" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Pullover hood with drawstring</li>
+            <li>Large front pocket</li>
+            <li>Lettering on the chest and sleeve, number on the back</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card product-card-wide">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/jacket-front.webp" alt="Front of a grey and black hooded jacket with a full zip" width="900" height="1200" loading="lazy">
-            <figcaption>Front</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/jacket-back.webp" alt="Back of the grey and black jacket with a name and the number 3" width="900" height="1200" loading="lazy">
-            <figcaption>Back</figcaption>
-          </figure>
-        </div>
+      <article class="product-card" id="hooded-jacket" data-category="apparel">
+        <button type="button" class="product-photo" aria-label="See photos and details: Hooded Jacket">
+            <img src="images/products/jacket-front.webp" alt="Front of a grey and black hooded jacket with a full zip" width="900" height="1080" class="photo-main">
+            <img src="images/products/jacket-back.webp" alt="Back of the grey and black jacket with a name and the number 3" width="900" height="1080" class="photo-second">
+        </button>
         <div class="product-info">
+          <p class="product-category">Hoodies &amp; Jackets</p>
           <h2>Hooded Jacket</h2>
-          <p>Full-zip jacket with a hood, in your colors with your name and number.</p>
-          <a href="index.html?sport=Jacket#quote-form" aria-label="Request a quote: hooded jacket">Request a Quote →</a>
+          <p class="product-text">Full-zip jacket with a hood, side pockets, and adjustable hem.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Jacket#quote-form" class="product-quote" aria-label="Request a quote: Hooded Jacket">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/jacket-front.webp" alt="Front of a grey and black hooded jacket with a full zip" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/jacket-back.webp" alt="Back of the grey and black jacket with a name and the number 3" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Full front zip and hood</li>
+            <li>Side pockets</li>
+            <li>Elastic cuffs and drawcord hem</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card product-card-wide">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/reversible-basketball-1.webp" alt="Maroon and black side of a reversible basketball jersey and shorts" width="900" height="1200" loading="lazy">
-            <figcaption>Side one</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/reversible-basketball-2.webp" alt="Black and white side of the same reversible basketball jersey and shorts" width="900" height="1200" loading="lazy">
-            <figcaption>Side two</figcaption>
-          </figure>
-        </div>
+      <article class="product-card" id="reversible-basketball" data-category="basketball">
+        <button type="button" class="product-photo" aria-label="See photos and details: Reversible Basketball Uniform">
+            <img src="images/products/reversible-1.webp" alt="Maroon and black side of a reversible basketball jersey and shorts" width="900" height="1080" class="photo-main">
+            <img src="images/products/reversible-2.webp" alt="Black and white side of the same basketball jersey and shorts" width="900" height="1080" class="photo-second">
+            <span class="product-badge">Reversible</span>
+        </button>
         <div class="product-info">
+          <p class="product-category">Basketball</p>
           <h2>Reversible Basketball Uniform</h2>
-          <p>One uniform with two looks. Turn it inside out to change colors.</p>
-          <a href="index.html?sport=Reversible%20basketball#quote-form" aria-label="Request a quote: reversible basketball uniform">Request a Quote →</a>
+          <p class="product-text">One uniform with two looks. Turn it inside out to change colors.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Reversible%20basketball#quote-form" class="product-quote" aria-label="Request a quote: Reversible Basketball Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/reversible-1.webp" alt="Maroon and black side of a reversible basketball jersey and shorts" width="900" height="1080" data-caption="Side one" loading="lazy">
+            <img src="images/products/reversible-2.webp" alt="Black and white side of the same basketball jersey and shorts" width="900" height="1080" data-caption="Side two" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Reversible jersey and shorts</li>
+            <li>Sleeveless V-neck jersey</li>
+            <li>Shorts with an elastic waist</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card product-card-wide">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/cheer-front.webp" alt="Front of a maroon, black and white cheerleading top and skirt" width="900" height="1200" loading="lazy">
-            <figcaption>Front</figcaption>
-          </figure>
-          <figure>
-            <img src="images/products/cheer-back.webp" alt="Back of the same cheerleading top and skirt" width="900" height="1200" loading="lazy">
-            <figcaption>Back</figcaption>
-          </figure>
-        </div>
+      <article class="product-card" id="cheerleading" data-category="cheerleading">
+        <button type="button" class="product-photo" aria-label="See photos and details: Cheerleading Uniform">
+            <img src="images/products/cheer-front.webp" alt="Front of a maroon, black and white cheerleading top and skirt" width="900" height="1080" class="photo-main">
+            <img src="images/products/cheer-back.webp" alt="Back of the same cheerleading top and skirt" width="900" height="1080" class="photo-second">
+        </button>
         <div class="product-info">
+          <p class="product-category">Cheerleading</p>
           <h2>Cheerleading Uniform</h2>
-          <p>Matching top and skirt, in your colors with your team name.</p>
-          <a href="index.html?sport=Cheerleading#quote-form" aria-label="Request a quote: cheerleading uniform">Request a Quote →</a>
+          <p class="product-text">Matching sleeveless top and skirt with a bold striped design.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Cheerleading#quote-form" class="product-quote" aria-label="Request a quote: Cheerleading Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/cheer-front.webp" alt="Front of a maroon, black and white cheerleading top and skirt" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/cheer-back.webp" alt="Back of the same cheerleading top and skirt" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Sleeveless V-neck top</li>
+            <li>Matching skirt with an elastic waist and side slit</li>
+            <li>Made in your colors, with your team name</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card">
-        <div class="product-photos">
-          <figure>
-            <img src="images/products/basketball.webp" alt="Black and blue basketball jersey and shorts" width="900" height="1200" loading="lazy">
-          </figure>
-        </div>
+      <article class="product-card" id="basketball" data-category="basketball">
+        <button type="button" class="product-photo" aria-label="See photos and details: Basketball Uniform">
+            <img src="images/products/basketball.webp" alt="Black and blue basketball jersey and shorts" width="900" height="1080" class="photo-main">
+        </button>
         <div class="product-info">
+          <p class="product-category">Basketball</p>
           <h2>Basketball Uniform</h2>
-          <p>Matching jersey and shorts, not reversible.</p>
-          <a href="index.html?sport=Basketball#quote-form" aria-label="Request a quote: basketball uniform">Request a Quote →</a>
+          <p class="product-text">Matching jersey and shorts with contrast trim and side stripes.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Basketball#quote-form" class="product-quote" aria-label="Request a quote: Basketball Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/basketball.webp" alt="Black and blue basketball jersey and shorts" width="900" height="1080" data-caption="Front" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Sleeveless V-neck jersey</li>
+            <li>Matching shorts with a drawstring waist</li>
+            <li>Contrast trim and side stripes</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
         </div>
       </article>
 
-      <article class="product-card product-card-custom">
-        <h2>Hats</h2>
-        <p>Custom hats to go with your team’s uniforms.</p>
-        <a href="index.html?sport=Hats#quote-form" class="primary-button" aria-label="Request a quote: hats">Get a Quote</a>
+      <article class="product-card product-card-plain" id="hats" data-category="hats">
+        <p class="product-category">Hats</p>
+        <h2>Custom Hats</h2>
+        <p class="product-text">Hats to go with your team’s uniforms. Tell us your colors and design.</p>
+        <a href="index.html?sport=Hats#quote-form" class="secondary-button" aria-label="Request a quote: custom hats">Get a Quote</a>
       </article>
 
-      <article class="product-card product-card-custom product-card-wide">
-        <h2>Need something else?</h2>
-        <p>Tell us what your team needs, and we will send you a quote.</p>
+      <article class="product-card product-card-plain product-card-other">
+        <p class="product-category">Anything else</p>
+        <h2>Don’t see it?</h2>
+        <p class="product-text">Tell us what your team needs, and we will send you a quote.</p>
         <a href="index.html?sport=Something%20else#quote-form" class="primary-button">Ask Us</a>
       </article>
 
     </div>
+
+    <p class="products-note">“SAMPLE” and the numbers are examples. Yours will show your own team.</p>
+
   </div>
 </section>
 <section class="sports-section" id="sports">
@@ -361,6 +448,37 @@
 
   </div>
 </section>
+    <dialog class="product-dialog" aria-labelledby="dialog-title">
+  <button type="button" class="dialog-close" aria-label="Close">×</button>
+
+  <div class="dialog-gallery">
+    <figure class="dialog-photo">
+      <img alt="" width="900" height="1080" />
+      <figcaption></figcaption>
+    </figure>
+    <div class="dialog-thumbs"></div>
+  </div>
+
+  <div class="dialog-info">
+    <p class="product-category"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="product-text"></p>
+    <div class="dialog-features"></div>
+
+    <dl class="dialog-facts">
+      <div>
+        <dt>Minimum order</dt>
+        <dd>Depends on the product. We will tell you with your quote.</dd>
+      </div>
+      <div>
+        <dt>Delivery</dt>
+        <dd>12 to 15 days after order confirmation. This can vary.</dd>
+      </div>
+    </dl>
+
+    <a class="primary-button dialog-quote">Request a Quote</a>
+  </div>
+</dialog>
     </main>
     <footer class="site-footer" id="contact">
   <div class="container footer-grid">
@@ -455,5 +573,6 @@
 </script>
 
 <script src="js/script.js?v=3"></script>
+<script src="js/products.js?v=1"></script>
 </body>
 </html>
