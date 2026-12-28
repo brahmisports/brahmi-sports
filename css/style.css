@@ -1830,6 +1830,11 @@ body:has(.product-dialog[open]) {
   transform: translateY(-4px);
 }
 
+.footer-review {
+  gap: 10px;
+  margin-top: 24px;
+}
+
 .footer-column {
   display: flex;
   flex-direction: column;
