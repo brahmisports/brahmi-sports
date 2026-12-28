@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <meta
+      name="description"
+      content="Custom football, basketball, baseball, soccer, and cheerleading uniforms, hoodies, jackets, and hats from Brahmi Sports."
+    />
+
+    <title>Products | Brahmi Sports</title>
+
+    <!-- When you change a .css or .js file, raise its ?v= number in every .html file.
+         Otherwise browsers can keep showing visitors the old copy. -->
+    <link rel="stylesheet" href="css/style.css?v=3" />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+/>
+  </head>
+
+  <body id="top">
+    <header class="site-header">
+      <div class="top-bar">
+        <div class="container top-bar-content">
+          <div class="top-contact">
+            <a href="mailto:brahmisports@gmail.com">
+              brahmisports@gmail.com
+            </a>
+
+            <a href="tel:+18402722202">+1 (840) 272-2202</a>
+          </div>
+
+          <p class="top-message">
+            Premium custom sportswear for teams and organizations
+          </p>
+
+          <div class="top-socials">
+            <a href="https://www.instagram.com/brahmisports/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/brahmi.sport" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar">
+        <div class="container navbar-content">
+          <a href="index.html" class="logo">
+  <img
+    src="images/logo/logo.webp"
+    alt="Brahmi Sports logo"
+    class="logo-image"
+  />
+</a>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active" aria-current="page">Products</a></li>
+            <li><a href="order-info.html">Order Info</a></li>
+            <li><a href="index.html#portfolio">Our Work</a></li>
+            <li><a href="index.html#about">About</a></li>
+          </ul>
+          <button class="menu-toggle" aria-label="Open navigation">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+          <a href="index.html#quote-form" class="quote-button">
+            Request a Quote
+            <span>→</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-banner">
+  <div class="container">
+    <p class="hero-label">OUR PRODUCTS</p>
+
+    <h1>
+      Made for
+      <span>your team.</span>
+    </h1>
+
+    <p class="hero-description">
+      Create your own customized uniforms, hoodies, jackets, and hats. You
+      choose the design, and approve a free mockup before we start.
+    </p>
+  </div>
+</section>
+<section class="products-section" id="products">
+  <div class="container">
+
+    <div class="product-filters" role="group" aria-label="Show products by type" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="football" aria-pressed="false">Football</button>
+      <button type="button" data-filter="basketball" aria-pressed="false">Basketball</button>
+      <button type="button" data-filter="cheerleading" aria-pressed="false">Cheerleading</button>
+      <button type="button" data-filter="apparel" aria-pressed="false">Hoodies &amp; Jackets</button>
+      <button type="button" data-filter="hats" aria-pressed="false">Hats</button>
+    </div>
+
+    <!-- To add a product, copy one <article> below. Give it its own id, set
+         data-category to one of the data-filter names above, and list every
+         photo under product-shots. The details window fills itself in. -->
+    <div class="products-grid">
+
+      <article class="product-card product-card-feature" id="football" data-category="football">
+        <button type="button" class="product-photo" aria-label="See photos and details: American Football Uniform">
+            <img src="images/products/football-red.webp" alt="Front of the red side of a football jersey with the number 23" width="900" height="1080" class="photo-main">
+            <img src="images/products/football-black.webp" alt="Front of the black side of the same football jersey" width="900" height="1080" class="photo-second">
+            <span class="product-badge">Reversible</span>
+        </button>
+        <div class="product-info">
+          <p class="product-category">Football</p>
+          <h2>American Football Uniform</h2>
+          <p class="product-text">A reversible jersey with football pants. Red on one side, black on the other.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Football#quote-form" class="product-quote" aria-label="Request a quote: American Football Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/football-red.webp" alt="Front of the red side of a football jersey with the number 23" width="900" height="1080" data-caption="Red side, front" loading="lazy">
+            <img src="images/products/football-black.webp" alt="Front of the black side of the same football jersey" width="900" height="1080" data-caption="Black side, front" loading="lazy">
+            <img src="images/products/football-set.webp" alt="Red side of the football jersey with football pants" width="900" height="1080" data-caption="Red side with pants" loading="lazy">
+            <img src="images/products/football-set-black.webp" alt="Black side of the football jersey with football pants" width="900" height="1080" data-caption="Black side with pants" loading="lazy">
+            <img src="images/products/football-red-back.webp" alt="Back of the red side with the number 23" width="900" height="1080" data-caption="Red side, back" loading="lazy">
+            <img src="images/products/football-black-back.webp" alt="Back of the black side with the number 23" width="900" height="1080" data-caption="Black side, back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Reversible jersey, so your team gets two looks</li>
+            <li>Football pants with a belt</li>
+            <li>V-neck collar</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card" id="hoodie" data-category="apparel">
+        <button type="button" class="product-photo" aria-label="See photos and details: Hoodie">
+            <img src="images/products/hoodie-front.webp" alt="Front of a maroon and black custom hoodie" width="900" height="1080" class="photo-main">
+            <img src="images/products/hoodie-back.webp" alt="Back of the maroon hoodie with the number 3" width="900" height="1080" class="photo-second">
+        </button>
+        <div class="product-info">
+          <p class="product-category">Hoodies &amp; Jackets</p>
+          <h2>Hoodie</h2>
+          <p class="product-text">Pullover hoodie with a front pocket and lettering on the sleeve.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Hoodie#quote-form" class="product-quote" aria-label="Request a quote: Hoodie">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/hoodie-front.webp" alt="Front of a maroon and black custom hoodie" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/hoodie-back.webp" alt="Back of the maroon hoodie with the number 3" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Pullover hood with drawstring</li>
+            <li>Large front pocket</li>
+            <li>Lettering on the chest and sleeve, number on the back</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card" id="hooded-jacket" data-category="apparel">
+        <button type="button" class="product-photo" aria-label="See photos and details: Hooded Jacket">
+            <img src="images/products/jacket-front.webp" alt="Front of a grey and black hooded jacket with a full zip" width="900" height="1080" class="photo-main">
+            <img src="images/products/jacket-back.webp" alt="Back of the grey and black jacket with a name and the number 3" width="900" height="1080" class="photo-second">
+        </button>
+        <div class="product-info">
+          <p class="product-category">Hoodies &amp; Jackets</p>
+          <h2>Hooded Jacket</h2>
+          <p class="product-text">Full-zip jacket with a hood, side pockets, and adjustable hem.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Jacket#quote-form" class="product-quote" aria-label="Request a quote: Hooded Jacket">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/jacket-front.webp" alt="Front of a grey and black hooded jacket with a full zip" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/jacket-back.webp" alt="Back of the grey and black jacket with a name and the number 3" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Full front zip and hood</li>
+            <li>Side pockets</li>
+            <li>Elastic cuffs and drawcord hem</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card" id="reversible-basketball" data-category="basketball">
+        <button type="button" class="product-photo" aria-label="See photos and details: Reversible Basketball Uniform">
+            <img src="images/products/reversible-1.webp" alt="Maroon and black side of a reversible basketball jersey and shorts" width="900" height="1080" class="photo-main">
+            <img src="images/products/reversible-2.webp" alt="Black and white side of the same basketball jersey and shorts" width="900" height="1080" class="photo-second">
+            <span class="product-badge">Reversible</span>
+        </button>
+        <div class="product-info">
+          <p class="product-category">Basketball</p>
+          <h2>Reversible Basketball Uniform</h2>
+          <p class="product-text">One uniform with two looks. Turn it inside out to change colors.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Reversible%20basketball#quote-form" class="product-quote" aria-label="Request a quote: Reversible Basketball Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/reversible-1.webp" alt="Maroon and black side of a reversible basketball jersey and shorts" width="900" height="1080" data-caption="Side one" loading="lazy">
+            <img src="images/products/reversible-2.webp" alt="Black and white side of the same basketball jersey and shorts" width="900" height="1080" data-caption="Side two" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Reversible jersey and shorts</li>
+            <li>Sleeveless V-neck jersey</li>
+            <li>Shorts with an elastic waist</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card" id="cheerleading" data-category="cheerleading">
+        <button type="button" class="product-photo" aria-label="See photos and details: Cheerleading Uniform">
+            <img src="images/products/cheer-front.webp" alt="Front of a maroon, black and white cheerleading top and skirt" width="900" height="1080" class="photo-main">
+            <img src="images/products/cheer-back.webp" alt="Back of the same cheerleading top and skirt" width="900" height="1080" class="photo-second">
+        </button>
+        <div class="product-info">
+          <p class="product-category">Cheerleading</p>
+          <h2>Cheerleading Uniform</h2>
+          <p class="product-text">Matching sleeveless top and skirt with a bold striped design.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Cheerleading#quote-form" class="product-quote" aria-label="Request a quote: Cheerleading Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/cheer-front.webp" alt="Front of a maroon, black and white cheerleading top and skirt" width="900" height="1080" data-caption="Front" loading="lazy">
+            <img src="images/products/cheer-back.webp" alt="Back of the same cheerleading top and skirt" width="900" height="1080" data-caption="Back" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Sleeveless V-neck top</li>
+            <li>Matching skirt with an elastic waist and side slit</li>
+            <li>Made in your colors, with your team name</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card" id="basketball" data-category="basketball">
+        <button type="button" class="product-photo" aria-label="See photos and details: Basketball Uniform">
+            <img src="images/products/basketball.webp" alt="Black and blue basketball jersey and shorts" width="900" height="1080" class="photo-main">
+        </button>
+        <div class="product-info">
+          <p class="product-category">Basketball</p>
+          <h2>Basketball Uniform</h2>
+          <p class="product-text">Matching jersey and shorts with contrast trim and side stripes.</p>
+          <div class="product-actions">
+            <button type="button" class="product-open">View Details</button>
+            <a href="index.html?sport=Basketball#quote-form" class="product-quote" aria-label="Request a quote: Basketball Uniform">Get a Quote →</a>
+          </div>
+        </div>
+        <div class="product-more" hidden>
+          <div class="product-shots">
+            <img src="images/products/basketball.webp" alt="Black and blue basketball jersey and shorts" width="900" height="1080" data-caption="Front" loading="lazy">
+          </div>
+          <ul class="product-features">
+            <li>Sleeveless V-neck jersey</li>
+            <li>Matching shorts with a drawstring waist</li>
+            <li>Contrast trim and side stripes</li>
+            <li>Made in your colors, with your team name and numbers</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="product-card product-card-plain" id="hats" data-category="hats">
+        <p class="product-category">Hats</p>
+        <h2>Custom Hats</h2>
+        <p class="product-text">Hats to go with your team’s uniforms. Tell us your colors and design.</p>
+        <a href="index.html?sport=Hats#quote-form" class="secondary-button" aria-label="Request a quote: custom hats">Get a Quote</a>
+      </article>
+
+      <article class="product-card product-card-plain product-card-other">
+        <p class="product-category">Anything else</p>
+        <h2>Don’t see it?</h2>
+        <p class="product-text">Tell us what your team needs, and we will send you a quote.</p>
+        <a href="index.html?sport=Something%20else#quote-form" class="primary-button">Ask Us</a>
+      </article>
+
+    </div>
+
+    <p class="products-note">“SAMPLE” and the numbers are examples. Yours will show your own team.</p>
+
+  </div>
+</section>
+<section class="process-section" id="customize">
+  <div class="container">
+
+    <div class="section-heading" data-aos="fade-up">
+      <p>MAKE IT YOURS</p>
+      <h2>CREATE YOUR OWN PRODUCTS</h2>
+    </div>
+
+    <div class="process-grid" data-aos="fade-up" data-aos-delay="150">
+
+      <article class="process-card">
+        <i class="fa-solid fa-palette process-icon"></i>
+
+        <h3>Your Colors</h3>
+
+        <p>
+          Choose the colors that match your team, school, or business.
+        </p>
+      </article>
+
+      <article class="process-card">
+        <i class="fa-solid fa-shield-halved process-icon"></i>
+
+        <h3>Your Name and Logo</h3>
+
+        <p>
+          Add your team name and logo to your products.
+        </p>
+      </article>
+
+      <article class="process-card">
+        <i class="fa-solid fa-shirt process-icon"></i>
+
+        <h3>Names and Numbers</h3>
+
+        <p>
+          Put a name and number on each jersey, hoodie, or jacket.
+        </p>
+      </article>
+
+      <article class="process-card">
+        <i class="fa-solid fa-pen-ruler process-icon"></i>
+
+        <h3>Your Own Design</h3>
+
+        <p>
+          Have an idea? Share it, and we will turn it into a free mockup.
+        </p>
+      </article>
+
+    </div>
+
+    <a href="index.html#quote-form" class="primary-button section-button">Start Your Design</a>
+
+  </div>
+</section>
+<section class="sports-section" id="sports">
+  <div class="container">
+
+    <div class="section-heading" data-aos="fade-up">
+      <p>EXPLORE OUR SPORTS</p>
+      <h2>UNIFORMS FOR EVERY GAME</h2>
+    </div>
+
+    <div class="sports-grid">
+
+      <article
+        class="sport-card football-card"
+        data-aos="fade-up"
+        data-aos-delay="0"
+      >
+        <div class="sport-card-content">
+          <h3>Football</h3>
+          <p>Custom Uniforms</p>
+          <a href="index.html?sport=Football#quote-form" aria-label="Request a football quote">→</a>
+        </div>
+      </article>
+
+      <article
+        class="sport-card baseball-card"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        <div class="sport-card-content">
+          <h3>Baseball</h3>
+          <p>Custom Uniforms</p>
+          <a href="index.html?sport=Baseball#quote-form" aria-label="Request a baseball quote">→</a>
+        </div>
+      </article>
+
+      <article
+        class="sport-card basketball-card"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+        <div class="sport-card-content">
+          <h3>Basketball</h3>
+          <p>Custom Uniforms</p>
+          <a href="index.html?sport=Basketball#quote-form" aria-label="Request a basketball quote">→</a>
+        </div>
+      </article>
+
+      <article
+        class="sport-card soccer-card"
+        data-aos="fade-up"
+        data-aos-delay="300"
+      >
+        <div class="sport-card-content">
+          <h3>Soccer</h3>
+          <p>Custom Uniforms</p>
+          <a href="index.html?sport=Soccer#quote-form" aria-label="Request a soccer quote">→</a>
+        </div>
+      </article>
+
+      <article
+        class="sport-card apparel-card"
+        data-aos="fade-up"
+        data-aos-delay="400"
+      >
+        <div class="sport-card-content">
+          <h3>Custom Apparel</h3>
+          <p>Custom Designs</p>
+          <a href="index.html?sport=Custom%20Apparel#quote-form" aria-label="Request a custom apparel quote">→</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+<section class="why-section" id="why">
+  <div class="container why-layout">
+
+    <div class="why-intro" data-aos="fade-right">
+      <p class="why-label">WHY CHOOSE BRAHMI SPORTS?</p>
+
+      <h2>
+        Quality that
+        <span>represents you</span>
+      </h2>
+
+      <p>
+        We combine premium materials, custom designs, reliable production,
+        and dedicated support to create teamwear that stands out.
+      </p>
+
+      <a href="index.html#about" class="secondary-button">Learn More</a>
+    </div>
+
+    <div class="why-grid">
+
+      <article class="why-card">
+        <i class="fa-solid fa-shield-halved why-icon"></i>
+        <h3>Premium Quality</h3>
+        <p>Durable materials made for performance.</p>
+      </article>
+
+      <article class="why-card">
+        <i class="fa-solid fa-pen-ruler why-icon"></i>
+        <h3>Custom Designs</h3>
+        <p>Unique uniforms built around your identity.</p>
+      </article>
+
+      <article class="why-card">
+        <i class="fa-solid fa-truck-fast why-icon"></i>
+        <h3>Fast Delivery</h3>
+        <p>Reliable production and shipping timelines.</p>
+      </article>
+
+      <article class="why-card">
+        <i class="fa-solid fa-headset why-icon"></i>
+        <h3>Dedicated Support</h3>
+        <p>Personal guidance from design to delivery.</p>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+<section class="cta-section">
+  <div class="container">
+
+    <div class="cta-content" data-aos="fade-up">
+      <p class="cta-label">LET’S BUILD YOUR TEAM LOOK</p>
+
+      <h2>
+        Tell Us What
+        <span>You Need</span>
+      </h2>
+
+      <p class="cta-text">
+        Send us your ideas, colors, and logo, and we will prepare a free
+        design mockup for you to approve.
+      </p>
+
+      <div class="cta-buttons">
+        <a href="index.html#quote-form" class="primary-button">Request a Quote</a>
+        <a href="order-info.html" class="secondary-button">Order Info</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+    <dialog class="product-dialog" aria-labelledby="dialog-title">
+  <button type="button" class="dialog-close" aria-label="Close">×</button>
+
+  <div class="dialog-gallery">
+    <figure class="dialog-photo">
+      <img alt="" width="900" height="1080" />
+      <figcaption></figcaption>
+    </figure>
+    <div class="dialog-thumbs"></div>
+  </div>
+
+  <div class="dialog-info">
+    <p class="product-category"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="product-text"></p>
+    <div class="dialog-features"></div>
+
+    <dl class="dialog-facts">
+      <div>
+        <dt>Minimum order</dt>
+        <dd>Depends on the product. We will tell you with your quote.</dd>
+      </div>
+      <div>
+        <dt>Delivery</dt>
+        <dd>12 to 15 days after order confirmation. This can vary.</dd>
+      </div>
+    </dl>
+
+    <a class="primary-button dialog-quote">Request a Quote</a>
+  </div>
+</dialog>
+    </main>
+    <footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+
+    <div class="footer-brand" data-aos="fade-up">
+      <img
+        src="images/logo/logo.webp"
+        alt="Brahmi Sports logo"
+        class="footer-logo"
+      />
+
+      <p>
+        Premium custom uniforms, sportswear, and apparel for teams,
+        clubs, schools, businesses, and athletes.
+      </p>
+
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/brahmisports/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/brahmi.sport" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/brahmi-sports-86a970366/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-column" data-aos="fade-up" data-aos-delay="100">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="order-info.html">Order Info</a>
+      <a href="index.html#portfolio">Our Work</a>
+      <a href="index.html#about">About Us</a>
+    </div>
+
+    <div class="footer-column" data-aos="fade-up" data-aos-delay="200">
+      <h3>Our Sports</h3>
+      <a href="index.html?sport=Football#quote-form">Football</a>
+      <a href="index.html?sport=Baseball#quote-form">Baseball</a>
+      <a href="index.html?sport=Basketball#quote-form">Basketball</a>
+      <a href="index.html?sport=Soccer#quote-form">Soccer</a>
+      <a href="index.html?sport=Custom%20Apparel#quote-form">Custom Apparel</a>
+    </div>
+
+    <div class="footer-column footer-contact" data-aos="fade-up" data-aos-delay="300">
+      <h3>Contact</h3>
+
+      <a href="mailto:brahmisports@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        brahmisports@gmail.com
+      </a>
+
+      <a href="tel:+18402722202">
+        <i class="fa-solid fa-phone"></i>
+        +1 (840) 272-2202
+      </a>
+
+    <a href="https://brahmisports.com" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-globe"></i>
+        brahmisports.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom" data-aos="fade-up" data-aos-delay="400">
+    <div class="container footer-bottom-content">
+      <p>© 2026 Brahmi Sports. All rights reserved.</p>
+
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 900,
+    once: true,
+    easing: "ease-out",
+    offset: 100,
+  });
+</script>
+
+<script src="js/script.js?v=3"></script>
+<script src="js/products.js?v=1"></script>
+</body>
+</html>
