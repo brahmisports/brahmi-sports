@@ -316,6 +316,122 @@ ul {
 .hero-image-wrapper:hover .hero-image {
   transform: scale(1.04);
 }
+/* Products section */
+
+.products-section {
+  padding: 90px 0;
+  background: #050505;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: #101010;
+  border: 1px solid #242424;
+}
+
+.product-card-wide {
+  grid-column: span 2;
+}
+
+.product-photos {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 2px;
+}
+
+.product-photos figure {
+  position: relative;
+}
+
+.product-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.product-photos figcaption {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.75);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.product-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+  border-top: 4px solid var(--red);
+}
+
+.product-card h2 {
+  font-size: 1.35rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  color: var(--light-gray);
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.product-info a {
+  margin-top: auto;
+  font-weight: 700;
+}
+
+.product-info a:hover {
+  color: var(--red);
+}
+
+.product-card-custom {
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px;
+}
+
+.product-card-custom .primary-button {
+  min-width: 0;
+}
+
+@media (max-width: 1000px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .products-section {
+    padding: 60px 0;
+  }
+
+  .products-grid {
+    gap: 14px;
+  }
+
+  .product-info,
+  .product-card-custom {
+    padding: 18px 16px;
+  }
+
+  .product-card h2 {
+    font-size: 1.1rem;
+  }
+}
+
 /* Sports section */
 
 .sports-section {
